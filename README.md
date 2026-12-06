@@ -61,6 +61,9 @@ vetrina (`zipanguludev.github.io`) prende i badge e perde «Coming soon».
 
 **Gli indirizzi delle pagine legali finiscono nelle schede degli store pubblicate
 e dentro l'app: non si rinominano e non si spostano più.**
+Lo stesso vale per l'ancora `#rights` sul punto 8 delle due informative: il link
+per l'eliminazione dei dati in Play Console (Sicurezza dei dati) è
+`privacy-policy.html#rights`.
 
 **L'informativa è un documento sul trattamento dei dati, non una presentazione del
 gioco**, scritta sul modello dell'art. 13 del GDPR come quella di Riviera. Quando
